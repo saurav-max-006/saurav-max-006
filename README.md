@@ -1,4 +1,4 @@
-# Hi, I'm Saurav narang 👋
+# Hi, I'm Saurav Narang 👋
 
 ## About Me
 - 🌱 I'm currently learning Git and version control
